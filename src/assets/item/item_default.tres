@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=2 format=3 uid="uid://cvpxcfkgomv0k"]
+
+[ext_resource type="Script" uid="uid://c7vbeu1hrlacg" path="res://src/item/item_data.gd" id="1_iunun"]
+
+[resource]
+script = ExtResource("1_iunun")
+max_durability = 0
+type = "any"
+metadata/_custom_type_script = "uid://c7vbeu1hrlacg"

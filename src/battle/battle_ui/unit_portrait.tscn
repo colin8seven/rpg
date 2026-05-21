@@ -1,0 +1,45 @@
+[gd_scene load_steps=3 format=3 uid="uid://cfmawpfucl375"]
+
+[ext_resource type="Script" uid="uid://dvk0apbmds1ya" path="res://src/battle/battle_ui/unit_portrait.gd" id="1_vnehh"]
+[ext_resource type="Texture2D" uid="uid://dboblgdttb8gy" path="res://src/assets/unit/portraits/dead_portrait.png" id="1_vxi53"]
+
+[node name="UnitPortrait" type="VBoxContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1038.2222
+offset_bottom = -557.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_vnehh")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 2
+texture = ExtResource("1_vxi53")
+
+[node name="NameLabel" type="Label" parent="."]
+layout_mode = 2
+text = "Name"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HealthBar" type="ProgressBar" parent="."]
+layout_mode = 2
+step = 1.0
+allow_greater = true
+allow_lesser = true
+
+[node name="ManaBar" type="ProgressBar" parent="."]
+layout_mode = 2
+step = 1.0
+allow_greater = true
+allow_lesser = true
+
+[node name="StaminaBar" type="ProgressBar" parent="."]
+layout_mode = 2
+step = 1.0
+allow_greater = true
+allow_lesser = true
+
+[node name="StatusAilments" type="FlowContainer" parent="."]
+layout_mode = 2

@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://di67pps8a3dp6"]
+
+[ext_resource type="Script" uid="uid://y82esqfwf4w0" path="res://src/unit/unit.gd" id="1_65pwm"]
+[ext_resource type="Resource" uid="uid://cknbfgjv1j6hy" path="res://src/assets/unit/unit_default.tres" id="2_guhoh"]
+
+[node name="Unit" type="Node2D"]
+script = ExtResource("1_65pwm")
+data = ExtResource("2_guhoh")
+metadata/_custom_type_script = "uid://y82esqfwf4w0"

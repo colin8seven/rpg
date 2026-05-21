@@ -1,0 +1,64 @@
+#Globals for unit and unit-related stuff
+enum Attribute{
+	STRENGTH,
+	DEXTERITY,
+	VITALITY,
+	INTELLIGENCE,
+	SPEED,
+	LUCK
+}
+enum Stat{
+	MAX_HEALTH,
+	CURR_HEALTH,
+	MAX_MANA,
+	CURR_MANA,
+	ATTACK_SKILL,
+	DEFENSE_SKILL,
+	ATTACK_POWER,
+	SPELL_POWER
+}
+enum Slot{
+	WEAPON1,
+	WEAPON2,
+	HEAD,
+	TORSO,
+	ARMS,
+	HANDS,
+	LEGS,
+	FEET,
+	ACC1,
+	ACC2
+	}
+enum ItemType{
+	WEAPON1,
+	WEAPON2,
+	HEAD,
+	TORSO,
+	ARMS,
+	HANDS,
+	LEGS,
+	FEET,
+	ACC,
+	CONSUME,
+	USE,
+	IMPORTANT
+	}
+
+enum Element{
+	FIRE,
+	CLOUD,
+	EARTH,
+	LIGHT,
+	DARK
+	}
+
+enum Status{
+	CONFUSE,
+	CHARM,
+	BLIND,
+	CURSE,
+	SLOW,
+	BLEED,
+	POISON,
+	FEAR
+	}

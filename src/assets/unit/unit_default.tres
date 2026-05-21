@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="UnitData" load_steps=3 format=3 uid="uid://cknbfgjv1j6hy"]
+
+[ext_resource type="Script" uid="uid://b2eq2g74y8xqu" path="res://src/unit/unit_data.gd" id="1_7tsu2"]
+[ext_resource type="Texture2D" uid="uid://lhtp25f4ped6" path="res://src/assets/unit/portraits/drunkguy_portrait.png" id="1_kt6v6"]
+
+[resource]
+script = ExtResource("1_7tsu2")
+tag = "default"
+portrait_texture = ExtResource("1_kt6v6")
+attributes = Dictionary[String, int]({
+"dexterity": 40,
+"intelligence": 40,
+"luck": 40,
+"speed": 40,
+"strength": 40,
+"vitality": 40
+})
+metadata/_custom_type_script = "uid://b2eq2g74y8xqu"

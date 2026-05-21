@@ -1,0 +1,51 @@
+[gd_scene load_steps=3 format=3 uid="uid://8qfkdh70opoo"]
+
+[ext_resource type="PackedScene" uid="uid://cfmawpfucl375" path="res://src/battle/battle_ui/unit_portrait.tscn" id="1_8cm64"]
+[ext_resource type="Script" uid="uid://weoidlxo1m8u" path="res://src/battle/battle_ui/battle_ui.gd" id="1_uk1k1"]
+
+[node name="BattleUI" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_uk1k1")
+
+[node name="PartyPortraits" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 376.0
+offset_right = 396.0
+offset_bottom = 560.0
+
+[node name="PartyPortrait1" parent="PartyPortraits" instance=ExtResource("1_8cm64")]
+layout_mode = 2
+
+[node name="PartyPortrait2" parent="PartyPortraits" instance=ExtResource("1_8cm64")]
+layout_mode = 2
+
+[node name="PartyPortrait3" parent="PartyPortraits" instance=ExtResource("1_8cm64")]
+layout_mode = 2
+
+[node name="PartyPortrait4" parent="PartyPortraits" instance=ExtResource("1_8cm64")]
+layout_mode = 2
+
+[node name="EnemyPortraits" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 48.0
+offset_right = 396.0
+offset_bottom = 232.0
+
+[node name="EnemyPortrait1" parent="EnemyPortraits" instance=ExtResource("1_8cm64")]
+layout_mode = 2
+
+[node name="EnemyPortrait2" parent="EnemyPortraits" instance=ExtResource("1_8cm64")]
+layout_mode = 2
+
+[node name="EnemyPortrait3" parent="EnemyPortraits" instance=ExtResource("1_8cm64")]
+layout_mode = 2
+
+[node name="EnemyPortrait4" parent="EnemyPortraits" instance=ExtResource("1_8cm64")]
+layout_mode = 2
